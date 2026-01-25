@@ -1,0 +1,30 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PolynomialLib", "PolynomialLib\\PolynomialLib.csproj", "{EA36C372-98CC-466D-BA02-5FEE159DC3B5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PolynomialLib.Tests", "PolynomialLib.Tests\\PolynomialLib.Tests.csproj", "{BD88A3A0-12E2-4265-B517-C19F2E176DAD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EA36C372-98CC-466D-BA02-5FEE159DC3B5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EA36C372-98CC-466D-BA02-5FEE159DC3B5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EA36C372-98CC-466D-BA02-5FEE159DC3B5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EA36C372-98CC-466D-BA02-5FEE159DC3B5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BD88A3A0-12E2-4265-B517-C19F2E176DAD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BD88A3A0-12E2-4265-B517-C19F2E176DAD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BD88A3A0-12E2-4265-B517-C19F2E176DAD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BD88A3A0-12E2-4265-B517-C19F2E176DAD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {31921A5F-D278-4610-A5BB-041E4F9AC955}
+	EndGlobalSection
+EndGlobal
